@@ -1,0 +1,8 @@
+# corilson9/vol-manifest-fetch
+*.tar.gz
+.env
+.pytest_cache/
+.idea/
+.env.local
+tmp/
+*.bak
