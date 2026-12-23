@@ -1,0 +1,1 @@
+Fetches remote docker volume backup checksum manifests over HTTP and prints plain text lines while exiting cleanly on SIGPIPE.
